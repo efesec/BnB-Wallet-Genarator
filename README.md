@@ -15,4 +15,4 @@ A dedicated tool for generating BEP-20 compatible wallets on the Binance Smart C
 | **Output File** | `bnbwallet.txt` |
 
 ## ⚖️ Legal Disclaimer
-This tool is "as-is" without any warranty. Any loss of funds due to software bugs, user negligence, or security breaches is the sole responsibility of the user.
+This software is provided for educational and testing purposes only. The developer assumes no responsibility for any financial loss, data theft, or loss of access to generated wallets. The user carries 100% of the legal and financial risk associated with the use of this script.
